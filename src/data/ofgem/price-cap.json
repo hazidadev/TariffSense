@@ -1,0 +1,1395 @@
+{
+  "source": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-energy-price-cap-standing-charges-and-unit-rates-region",
+  "retrievedAt": "2026-11-29T18:36:25.713Z",
+  "notes": "Rates as published by Ofgem, in pence, INCLUDING VAT as it applied in each period (5% on gas; 0% on electricity from 1 Oct 2026 to 30 Jun 2027). Rounded to 2dp by Ofgem. Multi-rate electricity is a single blended unit rate (Ofgem 58% peak / 42% off-peak split).",
+  "periods": [
+    {
+      "id": "2026-10",
+      "from": "2026-10-01",
+      "to": "2026-12-31",
+      "label": "October to December 2026"
+    },
+    {
+      "id": "2027-01",
+      "from": "2027-01-01",
+      "to": "2027-03-31",
+      "label": "January to March 2027"
+    }
+  ],
+  "rates": {
+    "direct_debit": {
+      "electricity_single": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 45.68,
+            "unitRateP": 26.49
+          },
+          "2027-01": {
+            "standingChargeP": 45.62,
+            "unitRateP": 32.85
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 61.58,
+            "unitRateP": 25.46
+          },
+          "2027-01": {
+            "standingChargeP": 61.51,
+            "unitRateP": 31.69
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 61.67,
+            "unitRateP": 25.6
+          },
+          "2027-01": {
+            "standingChargeP": 61.59,
+            "unitRateP": 32.11
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 55.14,
+            "unitRateP": 26.35
+          },
+          "2027-01": {
+            "standingChargeP": 55.07,
+            "unitRateP": 32.4
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 47.81,
+            "unitRateP": 26.47
+          },
+          "2027-01": {
+            "standingChargeP": 47.74,
+            "unitRateP": 32.78
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 61.41,
+            "unitRateP": 26.11
+          },
+          "2027-01": {
+            "standingChargeP": 61.33,
+            "unitRateP": 32.57
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 67.66,
+            "unitRateP": 27.86
+          },
+          "2027-01": {
+            "standingChargeP": 67.59,
+            "unitRateP": 34.44
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 42.92,
+            "unitRateP": 26.6
+          },
+          "2027-01": {
+            "standingChargeP": 42.88,
+            "unitRateP": 33.08
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 52.32,
+            "unitRateP": 26.88
+          },
+          "2027-01": {
+            "standingChargeP": 52.25,
+            "unitRateP": 33.29
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 51.84,
+            "unitRateP": 26.61
+          },
+          "2027-01": {
+            "standingChargeP": 51.76,
+            "unitRateP": 33.05
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 51.45,
+            "unitRateP": 25.36
+          },
+          "2027-01": {
+            "standingChargeP": 51.38,
+            "unitRateP": 31.65
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 57.23,
+            "unitRateP": 25.6
+          },
+          "2027-01": {
+            "standingChargeP": 57.16,
+            "unitRateP": 32
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 55.58,
+            "unitRateP": 26.58
+          },
+          "2027-01": {
+            "standingChargeP": 55.51,
+            "unitRateP": 32.86
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 55.41,
+            "unitRateP": 26.55
+          },
+          "2027-01": {
+            "standingChargeP": 55.35,
+            "unitRateP": 32.92
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 54.83,
+            "unitRateP": 26.32
+          },
+          "2027-01": {
+            "standingChargeP": 54.77,
+            "unitRateP": 32.69
+          }
+        }
+      },
+      "electricity_multi": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 45.13,
+            "unitRateP": 24.99
+          },
+          "2027-01": {
+            "standingChargeP": 45.02,
+            "unitRateP": 31.43
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 60.98,
+            "unitRateP": 24.12
+          },
+          "2027-01": {
+            "standingChargeP": 60.85,
+            "unitRateP": 30.43
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 61.13,
+            "unitRateP": 24.33
+          },
+          "2027-01": {
+            "standingChargeP": 60.99,
+            "unitRateP": 30.9
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 55.55,
+            "unitRateP": 24.93
+          },
+          "2027-01": {
+            "standingChargeP": 55.43,
+            "unitRateP": 31.07
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 47.75,
+            "unitRateP": 25.03
+          },
+          "2027-01": {
+            "standingChargeP": 47.64,
+            "unitRateP": 31.43
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 61.72,
+            "unitRateP": 24.7
+          },
+          "2027-01": {
+            "standingChargeP": 61.56,
+            "unitRateP": 31.22
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 67.02,
+            "unitRateP": 26.28
+          },
+          "2027-01": {
+            "standingChargeP": 66.88,
+            "unitRateP": 32.91
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 42.57,
+            "unitRateP": 25.08
+          },
+          "2027-01": {
+            "standingChargeP": 42.51,
+            "unitRateP": 31.63
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 52.48,
+            "unitRateP": 25.36
+          },
+          "2027-01": {
+            "standingChargeP": 52.41,
+            "unitRateP": 31.85
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 51.95,
+            "unitRateP": 25.17
+          },
+          "2027-01": {
+            "standingChargeP": 51.86,
+            "unitRateP": 31.68
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 51.02,
+            "unitRateP": 24.05
+          },
+          "2027-01": {
+            "standingChargeP": 50.93,
+            "unitRateP": 30.43
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 56.89,
+            "unitRateP": 24.32
+          },
+          "2027-01": {
+            "standingChargeP": 56.77,
+            "unitRateP": 30.79
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 55.8,
+            "unitRateP": 25.1
+          },
+          "2027-01": {
+            "standingChargeP": 55.71,
+            "unitRateP": 31.46
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 54.64,
+            "unitRateP": 25.14
+          },
+          "2027-01": {
+            "standingChargeP": 54.52,
+            "unitRateP": 31.59
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 54.62,
+            "unitRateP": 24.9
+          },
+          "2027-01": {
+            "standingChargeP": 54.51,
+            "unitRateP": 31.34
+          }
+        }
+      },
+      "gas": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 29.81,
+            "unitRateP": 7.86
+          },
+          "2027-01": {
+            "standingChargeP": 29.78,
+            "unitRateP": 10.85
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 29.79,
+            "unitRateP": 7.92
+          },
+          "2027-01": {
+            "standingChargeP": 29.77,
+            "unitRateP": 10.92
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 29.77,
+            "unitRateP": 7.9
+          },
+          "2027-01": {
+            "standingChargeP": 29.73,
+            "unitRateP": 10.89
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 29.87,
+            "unitRateP": 7.87
+          },
+          "2027-01": {
+            "standingChargeP": 29.84,
+            "unitRateP": 10.86
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 29.16,
+            "unitRateP": 8.17
+          },
+          "2027-01": {
+            "standingChargeP": 29.1,
+            "unitRateP": 11.16
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 29.89,
+            "unitRateP": 7.87
+          },
+          "2027-01": {
+            "standingChargeP": 29.86,
+            "unitRateP": 10.86
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 30.08,
+            "unitRateP": 7.91
+          },
+          "2027-01": {
+            "standingChargeP": 30.06,
+            "unitRateP": 10.9
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 30.2,
+            "unitRateP": 8.15
+          },
+          "2027-01": {
+            "standingChargeP": 30.19,
+            "unitRateP": 11.14
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 29.26,
+            "unitRateP": 8.05
+          },
+          "2027-01": {
+            "standingChargeP": 29.21,
+            "unitRateP": 11.04
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 29.34,
+            "unitRateP": 7.91
+          },
+          "2027-01": {
+            "standingChargeP": 29.28,
+            "unitRateP": 10.9
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 29.41,
+            "unitRateP": 7.82
+          },
+          "2027-01": {
+            "standingChargeP": 29.37,
+            "unitRateP": 10.81
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 29.71,
+            "unitRateP": 7.9
+          },
+          "2027-01": {
+            "standingChargeP": 29.68,
+            "unitRateP": 10.89
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 29.31,
+            "unitRateP": 8.12
+          },
+          "2027-01": {
+            "standingChargeP": 29.26,
+            "unitRateP": 11.11
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 29.96,
+            "unitRateP": 8.09
+          },
+          "2027-01": {
+            "standingChargeP": 29.94,
+            "unitRateP": 11.08
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 29.68,
+            "unitRateP": 7.97
+          },
+          "2027-01": {
+            "standingChargeP": 29.65,
+            "unitRateP": 10.96
+          }
+        }
+      }
+    },
+    "standard_credit": {
+      "electricity_single": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 53.73,
+            "unitRateP": 27.98
+          },
+          "2027-01": {
+            "standingChargeP": 53.62,
+            "unitRateP": 34.68
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 70.61,
+            "unitRateP": 26.89
+          },
+          "2027-01": {
+            "standingChargeP": 70.48,
+            "unitRateP": 33.46
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 70.67,
+            "unitRateP": 27.05
+          },
+          "2027-01": {
+            "standingChargeP": 70.54,
+            "unitRateP": 33.9
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 63.67,
+            "unitRateP": 27.83
+          },
+          "2027-01": {
+            "standingChargeP": 63.55,
+            "unitRateP": 34.21
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 56.41,
+            "unitRateP": 27.95
+          },
+          "2027-01": {
+            "standingChargeP": 56.3,
+            "unitRateP": 34.61
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 70.19,
+            "unitRateP": 27.58
+          },
+          "2027-01": {
+            "standingChargeP": 70.06,
+            "unitRateP": 34.39
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 76.72,
+            "unitRateP": 29.43
+          },
+          "2027-01": {
+            "standingChargeP": 76.6,
+            "unitRateP": 36.36
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 50.51,
+            "unitRateP": 28.09
+          },
+          "2027-01": {
+            "standingChargeP": 50.4,
+            "unitRateP": 34.92
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 61.19,
+            "unitRateP": 28.39
+          },
+          "2027-01": {
+            "standingChargeP": 61.07,
+            "unitRateP": 35.15
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 60.62,
+            "unitRateP": 28.11
+          },
+          "2027-01": {
+            "standingChargeP": 60.5,
+            "unitRateP": 34.9
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 60.05,
+            "unitRateP": 26.78
+          },
+          "2027-01": {
+            "standingChargeP": 59.92,
+            "unitRateP": 33.42
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 65.99,
+            "unitRateP": 27.04
+          },
+          "2027-01": {
+            "standingChargeP": 65.87,
+            "unitRateP": 33.78
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 64.55,
+            "unitRateP": 28.08
+          },
+          "2027-01": {
+            "standingChargeP": 64.43,
+            "unitRateP": 34.69
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 63.93,
+            "unitRateP": 28.05
+          },
+          "2027-01": {
+            "standingChargeP": 63.81,
+            "unitRateP": 34.76
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 63.49,
+            "unitRateP": 27.8
+          },
+          "2027-01": {
+            "standingChargeP": 63.37,
+            "unitRateP": 34.52
+          }
+        }
+      },
+      "electricity_multi": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 53.67,
+            "unitRateP": 26.39
+          },
+          "2027-01": {
+            "standingChargeP": 53.57,
+            "unitRateP": 33.17
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 70.52,
+            "unitRateP": 25.47
+          },
+          "2027-01": {
+            "standingChargeP": 70.4,
+            "unitRateP": 32.12
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 70.58,
+            "unitRateP": 25.69
+          },
+          "2027-01": {
+            "standingChargeP": 70.46,
+            "unitRateP": 32.62
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 63.59,
+            "unitRateP": 26.33
+          },
+          "2027-01": {
+            "standingChargeP": 63.48,
+            "unitRateP": 32.8
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 56.35,
+            "unitRateP": 26.43
+          },
+          "2027-01": {
+            "standingChargeP": 56.25,
+            "unitRateP": 33.18
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 70.11,
+            "unitRateP": 26.08
+          },
+          "2027-01": {
+            "standingChargeP": 69.99,
+            "unitRateP": 32.95
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 76.64,
+            "unitRateP": 27.74
+          },
+          "2027-01": {
+            "standingChargeP": 76.52,
+            "unitRateP": 34.74
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 50.45,
+            "unitRateP": 26.48
+          },
+          "2027-01": {
+            "standingChargeP": 50.36,
+            "unitRateP": 33.39
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 61.12,
+            "unitRateP": 26.78
+          },
+          "2027-01": {
+            "standingChargeP": 61.01,
+            "unitRateP": 33.61
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 60.55,
+            "unitRateP": 26.57
+          },
+          "2027-01": {
+            "standingChargeP": 60.44,
+            "unitRateP": 33.44
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 59.97,
+            "unitRateP": 25.39
+          },
+          "2027-01": {
+            "standingChargeP": 59.86,
+            "unitRateP": 32.12
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 65.91,
+            "unitRateP": 25.68
+          },
+          "2027-01": {
+            "standingChargeP": 65.79,
+            "unitRateP": 32.5
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 64.48,
+            "unitRateP": 26.5
+          },
+          "2027-01": {
+            "standingChargeP": 64.37,
+            "unitRateP": 33.21
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 63.85,
+            "unitRateP": 26.54
+          },
+          "2027-01": {
+            "standingChargeP": 63.74,
+            "unitRateP": 33.34
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 63.41,
+            "unitRateP": 26.29
+          },
+          "2027-01": {
+            "standingChargeP": 63.3,
+            "unitRateP": 33.08
+          }
+        }
+      },
+      "gas": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.29
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.44
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.35
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.5
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.32
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.47
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.29
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.45
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 37.48,
+            "unitRateP": 8.61
+          },
+          "2027-01": {
+            "standingChargeP": 37.37,
+            "unitRateP": 11.76
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.29
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.45
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.33
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.48
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 37.49,
+            "unitRateP": 8.58
+          },
+          "2027-01": {
+            "standingChargeP": 37.37,
+            "unitRateP": 11.74
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 37.49,
+            "unitRateP": 8.48
+          },
+          "2027-01": {
+            "standingChargeP": 37.37,
+            "unitRateP": 11.63
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.34
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.49
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.24
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.4
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 37.5,
+            "unitRateP": 8.33
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.48
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 37.49,
+            "unitRateP": 8.55
+          },
+          "2027-01": {
+            "standingChargeP": 37.37,
+            "unitRateP": 11.7
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 37.49,
+            "unitRateP": 8.52
+          },
+          "2027-01": {
+            "standingChargeP": 37.37,
+            "unitRateP": 11.67
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 37.49,
+            "unitRateP": 8.39
+          },
+          "2027-01": {
+            "standingChargeP": 37.38,
+            "unitRateP": 11.55
+          }
+        }
+      }
+    },
+    "prepayment": {
+      "electricity_single": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 45.68,
+            "unitRateP": 25.68
+          },
+          "2027-01": {
+            "standingChargeP": 45.62,
+            "unitRateP": 31.85
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 61.58,
+            "unitRateP": 24.68
+          },
+          "2027-01": {
+            "standingChargeP": 61.51,
+            "unitRateP": 30.72
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 61.67,
+            "unitRateP": 24.82
+          },
+          "2027-01": {
+            "standingChargeP": 61.59,
+            "unitRateP": 31.13
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 55.14,
+            "unitRateP": 25.54
+          },
+          "2027-01": {
+            "standingChargeP": 55.07,
+            "unitRateP": 31.41
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 47.81,
+            "unitRateP": 25.66
+          },
+          "2027-01": {
+            "standingChargeP": 47.74,
+            "unitRateP": 31.78
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 61.41,
+            "unitRateP": 25.31
+          },
+          "2027-01": {
+            "standingChargeP": 61.33,
+            "unitRateP": 31.58
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 67.66,
+            "unitRateP": 27.01
+          },
+          "2027-01": {
+            "standingChargeP": 67.59,
+            "unitRateP": 33.39
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 42.92,
+            "unitRateP": 25.78
+          },
+          "2027-01": {
+            "standingChargeP": 42.88,
+            "unitRateP": 32.07
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 52.32,
+            "unitRateP": 26.06
+          },
+          "2027-01": {
+            "standingChargeP": 52.25,
+            "unitRateP": 32.28
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 51.84,
+            "unitRateP": 25.8
+          },
+          "2027-01": {
+            "standingChargeP": 51.76,
+            "unitRateP": 32.05
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 51.45,
+            "unitRateP": 24.58
+          },
+          "2027-01": {
+            "standingChargeP": 51.38,
+            "unitRateP": 30.69
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 57.23,
+            "unitRateP": 24.82
+          },
+          "2027-01": {
+            "standingChargeP": 57.16,
+            "unitRateP": 31.02
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 55.58,
+            "unitRateP": 25.77
+          },
+          "2027-01": {
+            "standingChargeP": 55.51,
+            "unitRateP": 31.86
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 55.41,
+            "unitRateP": 25.74
+          },
+          "2027-01": {
+            "standingChargeP": 55.35,
+            "unitRateP": 31.92
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 54.83,
+            "unitRateP": 25.52
+          },
+          "2027-01": {
+            "standingChargeP": 54.77,
+            "unitRateP": 31.7
+          }
+        }
+      },
+      "electricity_multi": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 45.13,
+            "unitRateP": 24.23
+          },
+          "2027-01": {
+            "standingChargeP": 45.02,
+            "unitRateP": 30.47
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 60.98,
+            "unitRateP": 23.38
+          },
+          "2027-01": {
+            "standingChargeP": 60.85,
+            "unitRateP": 29.5
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 61.13,
+            "unitRateP": 23.59
+          },
+          "2027-01": {
+            "standingChargeP": 60.99,
+            "unitRateP": 29.97
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 55.55,
+            "unitRateP": 24.17
+          },
+          "2027-01": {
+            "standingChargeP": 55.43,
+            "unitRateP": 30.13
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 47.75,
+            "unitRateP": 24.27
+          },
+          "2027-01": {
+            "standingChargeP": 47.64,
+            "unitRateP": 30.48
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 61.72,
+            "unitRateP": 23.95
+          },
+          "2027-01": {
+            "standingChargeP": 61.56,
+            "unitRateP": 30.27
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 67.02,
+            "unitRateP": 25.48
+          },
+          "2027-01": {
+            "standingChargeP": 66.88,
+            "unitRateP": 31.91
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 42.57,
+            "unitRateP": 24.32
+          },
+          "2027-01": {
+            "standingChargeP": 42.51,
+            "unitRateP": 30.67
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 52.48,
+            "unitRateP": 24.59
+          },
+          "2027-01": {
+            "standingChargeP": 52.41,
+            "unitRateP": 30.88
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 51.95,
+            "unitRateP": 24.4
+          },
+          "2027-01": {
+            "standingChargeP": 51.86,
+            "unitRateP": 30.72
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 51.02,
+            "unitRateP": 23.32
+          },
+          "2027-01": {
+            "standingChargeP": 50.93,
+            "unitRateP": 29.51
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 56.89,
+            "unitRateP": 23.58
+          },
+          "2027-01": {
+            "standingChargeP": 56.77,
+            "unitRateP": 29.86
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 55.8,
+            "unitRateP": 24.33
+          },
+          "2027-01": {
+            "standingChargeP": 55.71,
+            "unitRateP": 30.51
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 54.64,
+            "unitRateP": 24.37
+          },
+          "2027-01": {
+            "standingChargeP": 54.52,
+            "unitRateP": 30.63
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 54.62,
+            "unitRateP": 24.14
+          },
+          "2027-01": {
+            "standingChargeP": 54.51,
+            "unitRateP": 30.39
+          }
+        }
+      },
+      "gas": {
+        "G": {
+          "2026-10": {
+            "standingChargeP": 29.81,
+            "unitRateP": 7.58
+          },
+          "2027-01": {
+            "standingChargeP": 29.78,
+            "unitRateP": 10.49
+          }
+        },
+        "F": {
+          "2026-10": {
+            "standingChargeP": 29.79,
+            "unitRateP": 7.66
+          },
+          "2027-01": {
+            "standingChargeP": 29.77,
+            "unitRateP": 10.57
+          }
+        },
+        "M": {
+          "2026-10": {
+            "standingChargeP": 29.77,
+            "unitRateP": 7.61
+          },
+          "2027-01": {
+            "standingChargeP": 29.73,
+            "unitRateP": 10.52
+          }
+        },
+        "P": {
+          "2026-10": {
+            "standingChargeP": 29.87,
+            "unitRateP": 7.57
+          },
+          "2027-01": {
+            "standingChargeP": 29.84,
+            "unitRateP": 10.48
+          }
+        },
+        "H": {
+          "2026-10": {
+            "standingChargeP": 29.16,
+            "unitRateP": 7.94
+          },
+          "2027-01": {
+            "standingChargeP": 29.1,
+            "unitRateP": 10.84
+          }
+        },
+        "N": {
+          "2026-10": {
+            "standingChargeP": 29.89,
+            "unitRateP": 7.57
+          },
+          "2027-01": {
+            "standingChargeP": 29.86,
+            "unitRateP": 10.48
+          }
+        },
+        "D": {
+          "2026-10": {
+            "standingChargeP": 30.08,
+            "unitRateP": 7.62
+          },
+          "2027-01": {
+            "standingChargeP": 30.06,
+            "unitRateP": 10.53
+          }
+        },
+        "C": {
+          "2026-10": {
+            "standingChargeP": 30.2,
+            "unitRateP": 7.9
+          },
+          "2027-01": {
+            "standingChargeP": 30.19,
+            "unitRateP": 10.8
+          }
+        },
+        "J": {
+          "2026-10": {
+            "standingChargeP": 29.26,
+            "unitRateP": 7.78
+          },
+          "2027-01": {
+            "standingChargeP": 29.21,
+            "unitRateP": 10.69
+          }
+        },
+        "A": {
+          "2026-10": {
+            "standingChargeP": 29.34,
+            "unitRateP": 7.68
+          },
+          "2027-01": {
+            "standingChargeP": 29.28,
+            "unitRateP": 10.58
+          }
+        },
+        "B": {
+          "2026-10": {
+            "standingChargeP": 29.41,
+            "unitRateP": 7.54
+          },
+          "2027-01": {
+            "standingChargeP": 29.37,
+            "unitRateP": 10.44
+          }
+        },
+        "E": {
+          "2026-10": {
+            "standingChargeP": 29.71,
+            "unitRateP": 7.64
+          },
+          "2027-01": {
+            "standingChargeP": 29.68,
+            "unitRateP": 10.54
+          }
+        },
+        "L": {
+          "2026-10": {
+            "standingChargeP": 29.31,
+            "unitRateP": 7.89
+          },
+          "2027-01": {
+            "standingChargeP": 29.26,
+            "unitRateP": 10.79
+          }
+        },
+        "K": {
+          "2026-10": {
+            "standingChargeP": 29.96,
+            "unitRateP": 7.8
+          },
+          "2027-01": {
+            "standingChargeP": 29.94,
+            "unitRateP": 10.7
+          }
+        },
+        "GB": {
+          "2026-10": {
+            "standingChargeP": 29.68,
+            "unitRateP": 7.7
+          },
+          "2027-01": {
+            "standingChargeP": 29.65,
+            "unitRateP": 10.6
+          }
+        }
+      }
+    }
+  }
+}

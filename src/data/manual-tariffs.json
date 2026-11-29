@@ -1,0 +1,4 @@
+{
+  "$comment": "Tariffs added by hand (Phase 2 moves this to the admin panel + Supabase). Only add prices you can link to on the supplier's own site. Rates are pence INCLUDING VAT, exactly as the supplier publishes them. See src/lib/data/adapters/manual.ts for the format.",
+  "tariffs": []
+}
