@@ -37,6 +37,7 @@ import { useIsClient } from "@/lib/client/use-is-client";
 import { REGION_NAMES } from "@/lib/data/region-names";
 import { answersSchema, type Answers } from "@/lib/engine/answers";
 import { REGION_IDS, type RegionId } from "@/lib/engine/types";
+import { BillStep } from "./bill-step";
 import { OptionCards, ToggleCard } from "./option-cards";
 
 type Set = (patch: Partial<Draft>, advance?: boolean) => void;
@@ -48,7 +49,14 @@ interface StepDef {
   optional?: boolean;
   when?: (d: Draft) => boolean;
   valid: (d: Draft) => boolean;
-  render: (d: Draft, set: Set) => React.ReactNode;
+  render: (d: Draft, set: Set, nav: Nav) => React.ReactNode;
+  /** The step renders its own buttons. */
+  customNav?: boolean;
+}
+
+interface Nav {
+  /** Apply answers and go to the next question that still needs an answer. */
+  jumpAhead: (patch: Partial<Draft>) => void;
 }
 
 const num = (s: string) => {
@@ -336,6 +344,21 @@ function ExtrasStep({ d, set }: { d: Draft; set: Set }) {
 
 const STEPS: StepDef[] = [
   {
+    id: "bill",
+    title: "Got a recent energy bill?",
+    help: "Upload it and we'll fill in most of the answers for you, with your real usage and rates.",
+    customNav: true,
+    valid: (d) => !!d.billFound?.length || !!d.billSkipped,
+    render: (d, set, nav) => (
+      <BillStep
+        draft={d}
+        onApply={(patch) => set({ ...patch, billSkipped: false })}
+        onSkip={() => nav.jumpAhead({ billSkipped: true })}
+        onContinue={() => nav.jumpAhead({})}
+      />
+    ),
+  },
+  {
     id: "postcode",
     title: "What's your postcode?",
     valid: (d) => !!d.postcode && (!!d.regionName || !!d.regionId),
@@ -575,9 +598,8 @@ const STEPS: StepDef[] = [
 
 /** Fill sensible defaults for skipped optional questions and validate. */
 export function finalise(d: Draft) {
-  const { step: _step, regionName: _rn, ...rest } = d;
-  void _step;
-  void _rn;
+  const { step: _step, regionName: _rn, billFound: _bf, billNotes: _bn, billSkipped: _bs, ...rest } = d;
+  void [_step, _rn, _bf, _bn, _bs];
   const rates = rest.currentRates && Object.values(rest.currentRates).some((v) => v !== undefined) ? rest.currentRates : undefined;
   return answersSchema.safeParse({
     meter: "unknown",
@@ -646,6 +668,18 @@ function QuestionnaireForm() {
     }
   };
 
+  const nav: Nav = {
+    jumpAhead: (patch) => {
+      setError(null);
+      const next = { ...draft, ...patch };
+      setDraft(next);
+      // Questions the bill already answered are skipped; Back still reaches them.
+      const remaining = steps.findIndex((s, k) => k > index && !s.valid(next));
+      if (remaining === -1) submit(next);
+      else setIndex(remaining);
+    },
+  };
+
   const progress = Math.round((index / steps.length) * 100);
   const canContinue = step.valid(draft);
 
@@ -679,14 +713,14 @@ function QuestionnaireForm() {
         </div>
 
         <div key={step.id} className="animate-in fade-in-0 slide-in-from-right-2 duration-200">
-          {step.render(draft, set)}
+          {step.render(draft, set, nav)}
         </div>
 
         <p aria-live="assertive" className="min-h-5 text-sm text-destructive">
           {error}
         </p>
 
-        <div className="flex items-center gap-3 pt-2">
+        <div className={step.customNav ? "hidden" : "flex items-center gap-3 pt-2"}>
           {index > 0 && (
             <Button variant="outline" size="lg" className="h-12 px-4" onClick={() => setIndex((i) => Math.max(0, i - 1))}>
               <ArrowLeft aria-hidden /> Back

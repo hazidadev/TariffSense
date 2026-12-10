@@ -22,7 +22,14 @@ function write(key: string, value: unknown) {
   }
 }
 
-export type Draft = Partial<Answers> & { step?: number; regionName?: string };
+export type Draft = Partial<Answers> & {
+  step?: number;
+  regionName?: string;
+  /** What we read from an uploaded bill, shown back to the user. */
+  billFound?: string[];
+  billNotes?: string | null;
+  billSkipped?: boolean;
+};
 
 export const loadDraft = () => read<Draft>(DRAFT) ?? {};
 export const saveDraft = (d: Draft) => write(DRAFT, d);

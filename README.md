@@ -19,7 +19,7 @@ npm run lint && npm run typecheck
 npm run build && npm start
 ```
 
-No environment variables are needed for Phase 1. See `.env.example` for the later phases.
+Everything works without environment variables except bill upload, which needs `ANTHROPIC_API_KEY` (see `.env.example`). Without the key, the upload screen tells users to answer the questions instead.
 
 > Behind a corporate/sandbox proxy, Node's `fetch` ignores `HTTPS_PROXY`. Run with `NODE_USE_ENV_PROXY=1` (Node ≥ 22.21).
 
@@ -67,6 +67,10 @@ Key modelling decisions:
 - If the user is on a fixed deal ending within the window, it rolls onto the price cap after the end date.
 - A switch is only recommended if it saves money.
 - No tariff price is ever invented. Every price comes from Ofgem, a supplier API, or a manual entry that must have a `sourceUrl`.
+
+### Bill upload (`src/app/api/bill`, `src/lib/bill`)
+
+The first question lets people upload a bill (PDF or photo). Photos are shrunk in the browser first. Claude (`claude-opus-5-5`, structured output) reads the tariff details, and `billToPatch` turns them into questionnaire answers. Values outside sensible ranges are dropped, and the bill file isn't stored. Questions the bill answered are skipped, but the user can go Back to check them.
 
 ### Data adapters (`src/lib/data`)
 

@@ -24,6 +24,11 @@ export default function Privacy() {
           <strong>Your postcode</strong> is used to find your electricity region. If our own table can&apos;t place it, we look it up with the Octopus Energy
           public API, sending the postcode only.
         </li>
+        <li>
+          <strong>Bills you upload</strong> are sent securely to Anthropic, the AI provider we use to read them, only to pick out your tariff details
+          (supplier, rates, yearly usage, deal end date and postcode). We tell it not to pick out your name, account number or full address. We don&apos;t
+          store the file, and you can always answer the questions instead.
+        </li>
         <li><strong>Share links</strong> contain only your rounded saving amount, never your answers.</li>
         <li>
           <strong>Accounts</strong> (coming soon) will store your saved profile and alert settings, so we can email you when a cheaper tariff appears. You
