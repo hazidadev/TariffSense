@@ -34,6 +34,8 @@ const ERRORS: Record<string, string> = {
   not_a_bill: "That doesn't look like a gas or electricity bill. Try another page, or your annual statement.",
   unreadable: "We couldn't read the details from that file. Try a clearer photo, or the PDF from your supplier's website or app.",
   busy: "We couldn't read it just now. Please try again in a minute.",
+  limit_user: "You've reached today's limit for bill uploads. Answer a few quick questions instead, or try again tomorrow.",
+  limit_total: "Bill reading is very busy today. Answer a few quick questions instead, or try again tomorrow.",
 };
 
 export function BillStep({

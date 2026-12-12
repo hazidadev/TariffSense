@@ -3,6 +3,7 @@ import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { NextResponse } from "next/server";
 import { billExtractionSchema } from "@/lib/bill/schema";
 import { billToPatch } from "@/lib/bill/to-draft";
+import { billLimiter, clientKey } from "@/lib/rate-limit";
 
 /** Reading a multi-page PDF can take a while. */
 export const maxDuration = 60;
@@ -46,6 +47,13 @@ export async function POST(request: Request) {
   const isImage = (IMAGE_TYPES as readonly string[]).includes(file.type);
   if (!isPdf && !isImage) return NextResponse.json({ error: "unsupported_type" }, { status: 415 });
 
+  // Only uploads that reach the bill reader count towards the limit.
+  const key = clientKey(request);
+  const allowed = billLimiter.take(key);
+  if (!allowed.ok) {
+    return NextResponse.json({ error: allowed.reason === "per_user" ? "limit_user" : "limit_total" }, { status: 429 });
+  }
+
   const data = Buffer.from(await file.arrayBuffer()).toString("base64");
   const documentBlock: Anthropic.Beta.BetaContentBlockParam = isPdf
     ? { type: "document", source: { type: "base64", media_type: "application/pdf", data } }
@@ -78,6 +86,7 @@ export async function POST(request: Request) {
     if (!found.length) return NextResponse.json({ error: "unreadable" }, { status: 422 });
     return NextResponse.json({ patch, found, notes: extraction.notes }, { headers: { "cache-control": "no-store" } });
   } catch (error) {
+    if (!(error instanceof Anthropic.BadRequestError)) billLimiter.refund(key);
     if (error instanceof Anthropic.RateLimitError) {
       return NextResponse.json({ error: "busy" }, { status: 503 });
     }
